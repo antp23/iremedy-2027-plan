@@ -44,8 +44,8 @@
     { name: "Kranti / Mark (UPS)", category: "Commercial", org: "UPS Healthcare / Roadie", role: "Bridge to Roadie delivery integration for MetaPharma.", nextStep: "Follow up on Roadie introduction" },
     { name: "Laura Anthony", category: "Commercial", org: "VIP Board", role: "Confirmed on the VIP board during the review.", nextStep: "Maintain on VIP list" },
     { name: "Jim Hardings", category: "Commercial", org: "Tech / Prior Stock History", role: "Loose tech contact; software projects not a near-term revenue driver.", nextStep: "Maintain loosely" },
-    { name: "Tomas", category: "Commercial", org: "VIP Board", role: "Listed on the conference-room VIP whiteboard (not named in audio).", nextStep: "Confirm context" },
-    { name: "Beadle", category: "Commercial", org: "VIP Board", role: "Listed on the conference-room VIP whiteboard (not named in audio).", nextStep: "Confirm context" },
+    { name: "Tomas", category: "Commercial", org: "VIP Board", role: "Listed on the VIP board.", nextStep: "Confirm context" },
+    { name: "Beadle", category: "Commercial", org: "VIP Board", role: "Listed on the VIP board.", nextStep: "Confirm context" },
   ];
 
   const state = {
@@ -119,6 +119,11 @@
       state.rampMode === "quarterly"
         ? "Quarterly targets that sum to $" + ANNUAL_TARGET_M + "M"
         : "Running total through each quarter, ending at $" + ANNUAL_TARGET_M + "M";
+    document.getElementById("ramp-summary").innerHTML = points
+      .map(function (point) {
+        return "<div><dt>" + point.label + "</dt><dd>" + point.display + "</dd></div>";
+      })
+      .join("");
   }
 
   function renderStreams() {
@@ -242,6 +247,32 @@
   document.getElementById("metric-q1").textContent = "$" + QUARTERS[0].quarterly + "M";
   document.getElementById("metric-baseline").textContent = "$" + BASELINE_2026_M + "M";
   document.getElementById("metric-target").textContent = "$" + ANNUAL_TARGET_M + "M";
+
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImage = document.getElementById("lightbox-image");
+
+  function closeLightbox() {
+    lightbox.hidden = true;
+    lightboxImage.removeAttribute("src");
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll("[data-lightbox]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      lightboxImage.src = button.getAttribute("data-lightbox");
+      lightboxImage.alt = button.getAttribute("data-alt") || "";
+      lightbox.hidden = false;
+      document.body.style.overflow = "hidden";
+    });
+  });
+
+  document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+  lightbox.addEventListener("click", function (event) {
+    if (event.target === lightbox) closeLightbox();
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && !lightbox.hidden) closeLightbox();
+  });
 
   renderRamp();
   renderStreams();

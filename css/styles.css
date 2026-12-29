@@ -108,9 +108,8 @@ input {
 
 .brand-name {
   font-weight: 650;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  font-size: 13px;
+  letter-spacing: 0.01em;
+  font-size: 16px;
 }
 
 .nav {
@@ -335,7 +334,8 @@ input {
   grid-template-columns: repeat(4, 1fr);
   align-items: stretch;
   gap: 14px;
-  min-height: 300px;
+  flex: 1;
+  min-height: 320px;
   padding: 8px 4px 0;
   background:
     linear-gradient(to top, transparent 31px, var(--hairline) 31px, var(--hairline) 32px, transparent 32px),
@@ -348,7 +348,8 @@ input {
   align-items: center;
   justify-content: flex-end;
   gap: 10px;
-  height: 300px;
+  min-height: 320px;
+  height: 100%;
 }
 
 .bar-value {
@@ -362,7 +363,37 @@ input {
   align-items: flex-end;
   width: 100%;
   max-width: 78px;
-  height: 210px;
+  flex: 1;
+  min-height: 210px;
+}
+
+.ramp-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 18px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--hairline);
+}
+
+.ramp-summary div {
+  text-align: center;
+}
+
+.ramp-summary dt {
+  margin: 0;
+  color: var(--slate);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ramp-summary dd {
+  margin: 4px 0 0;
+  font-family: var(--serif);
+  font-size: 20px;
+  color: var(--deep);
 }
 
 .bar-fill {
@@ -684,18 +715,63 @@ tbody tr:last-child td {
   font-size: 16px;
 }
 
-.board pre {
-  margin: 0;
-  max-height: 340px;
-  overflow: auto;
-  padding: 14px;
+.board-photo {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
   background: var(--mist);
   border-radius: 12px;
-  color: var(--graphite);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 12.5px;
-  line-height: 1.5;
-  white-space: pre-wrap;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.board-photo img {
+  width: 100%;
+  height: auto;
+  background: var(--mist);
+}
+
+.board-hint {
+  margin: 10px 0 0;
+  color: var(--slate);
+  font-size: 13px;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  padding: 28px;
+  background: rgba(7, 24, 36, 0.88);
+}
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox img {
+  max-width: min(1100px, 100%);
+  max-height: calc(100vh - 80px);
+  width: auto;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  border: 0;
+  border-radius: 999px;
+  padding: 8px 14px;
+  background: var(--white);
+  color: var(--ink);
+  cursor: pointer;
+  font-weight: 700;
 }
 
 .site-footer {
@@ -758,12 +834,14 @@ tbody tr:last-child td {
   .chart,
   .bar-col {
     min-height: 260px;
-    height: 260px;
   }
 
   .bar-track {
-    height: 170px;
     min-height: 170px;
+  }
+
+  .board-photo img {
+    height: auto;
   }
 }
 

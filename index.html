@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      name="description"
+      content="Dec 22, 2026 planning session (Anthony, Tony, Willem): $150M 2027 revenue target, $25M Q1 ramp, eight 2027 milestones, five Q1 next steps, and the VIP network."
+    />
+    <title>iRemedy 2027 &amp; Q1 Planning</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">
+          <img class="brand-mark" src="favicon.svg" alt="" width="32" height="32" />
+          <span class="brand-name">iRemedy</span>
+        </a>
+        <nav class="nav" aria-label="Briefing sections">
+          <a href="#revenue-model">01 Revenue</a>
+          <a href="#milestones-next-steps">02 Milestones</a>
+          <a href="#vip-network">03 VIP network</a>
+          <a href="#whiteboard-reference">04 Whiteboards</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap">
+          <p class="eyebrow">Internal briefing <span>Dec 22, 2026</span></p>
+          <h1>2027 &amp; Q1 Planning</h1>
+          <p class="hero-lead">
+            End-of-year strategy session held Tuesday, Dec 22, 2026. The $150M annual goal is framed as a conservative-to-medium target anchored by $100M from Strive, with $167M in penciled streams and an upside model of $170–180M with no additional M&amp;A.
+          </p>
+          <div class="hero-meta">
+            <span>Anthony Paquin</span>
+            <span>Tony Paquin</span>
+            <span>Willem Griffioen</span>
+            <span>Stuart, FL</span>
+          </div>
+
+          <div class="metrics">
+            <article class="metric">
+              <p class="metric-value" id="metric-target">$150M</p>
+              <p class="metric-label">2027 Target</p>
+              <p class="metric-detail">Conservative / medium case</p>
+            </article>
+            <article class="metric">
+              <p class="metric-value" id="metric-streams">$167M</p>
+              <p class="metric-label">Penciled Streams</p>
+              <p class="metric-detail" id="metric-streams-detail">$67M ex-Strive build-up</p>
+            </article>
+            <article class="metric">
+              <p class="metric-value" id="metric-q1">$25M</p>
+              <p class="metric-label">Q1 Target</p>
+              <p class="metric-detail">Treated as achievable</p>
+            </article>
+            <article class="metric">
+              <p class="metric-value" id="metric-baseline">$2M</p>
+              <p class="metric-label">2026 Baseline</p>
+              <p class="metric-detail">Estimate, incl. Direct</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="revenue-model">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">01 <span>Revenue model</span></p>
+              <h2>The $150M ramp</h2>
+            </div>
+          </div>
+          <p class="section-copy">
+            The settled quarterly split is $25M, $35M, $40M, and $50M. Penciled streams sum to $167M against the $150M headline goal. The $150M target is a stretch if Strive does not come through, which is why leadership presence in Phoenix is prioritized.
+          </p>
+
+          <div class="panel-grid">
+            <article class="panel">
+              <div class="panel-head">
+                <div>
+                  <h3>Quarterly Ramp ($150M)</h3>
+                  <p class="panel-kicker" id="ramp-kicker">Quarterly targets that sum to $150M</p>
+                </div>
+                <div class="segmented" role="group" aria-label="Ramp view">
+                  <button type="button" data-ramp data-value="quarterly" aria-pressed="true">Quarterly</button>
+                  <button type="button" data-ramp data-value="cumulative" aria-pressed="false">Cumulative</button>
+                </div>
+              </div>
+              <div class="chart" id="ramp-chart" aria-live="polite"></div>
+              <dl class="ramp-summary" id="ramp-summary"></dl>
+            </article>
+
+            <article class="panel">
+              <div class="panel-head">
+                <div>
+                  <h3 id="streams-heading">Revenue Streams ($167M)</h3>
+                  <p class="panel-kicker">Working build-up from the Annual Goal board</p>
+                </div>
+                <div class="segmented" role="group" aria-label="Stream view">
+                  <button type="button" data-stream data-value="all" aria-pressed="true">All streams</button>
+                  <button type="button" data-stream data-value="non-strive" aria-pressed="false">Ex-Strive</button>
+                </div>
+              </div>
+              <div class="stream-list" id="stream-list"></div>
+            </article>
+          </div>
+
+          <div class="note">
+            <strong>How to read the board.</strong>
+            Penciled streams sum to $167M against the $150M headline goal, leaving a $17M buffer across diversification lines. Leadership presence in Phoenix is prioritized to protect the $100M Strive assumption, while Badal ($5–10M upside), Greek manufacturing, and distributor M&amp;A sit outside the base board.
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-mist" id="milestones-next-steps">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">02 <span>Execution</span></p>
+              <h2>Milestones &amp; next steps</h2>
+            </div>
+          </div>
+          <p class="section-copy">
+            The accomplishments board is a 2027 milestone list. The next-steps board is the shorter near-term sequence for Q1.
+          </p>
+
+          <div class="split">
+            <article class="panel">
+              <h3>2027 Key Accomplishments</h3>
+              <div class="stack">
+                <div class="item">
+                  <div class="item-lead">2027</div>
+                  <div>
+                    <h4>2 Gov't Contracts — TradeSpy (USA &amp; EU)</h4>
+                    <p>One US and one EU TradeSpy government contract; EU deal validates alternate use cases and creates urgency for US buyers.</p>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-lead">Jan / Jun</div>
+                  <div>
+                    <h4>TradeSpy 27 — Define in Jan, Achieve in June</h4>
+                    <p>Core IP milestone. Anthony to define in writing in January from the current document and achieve autonomous deployment by June.</p>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-lead">2027</div>
+                  <div>
+                    <h4>1 USG Exclusive Product (FSS crossed out)</h4>
+                    <p>Lock US market exclusivity first before pursuing FSS (which takes months). Irini's FDA-approved Greek facilities noted as a route.</p>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-lead">Q1</div>
+                  <div>
+                    <h4>Own Jeffry's Pharmacy</h4>
+                    <p>Acquire Jeffry Bray's pharmacy (Retriance) in Q1 once public; serves as revenue driver, demo site, and pharmacy-division base.</p>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-lead">2027</div>
+                  <div>
+                    <h4>Tony -&gt; USG (Bond Program)</h4>
+                    <p>Department of War Bond Program via Adrienne for Stumo — preferred over SGE status to avoid SGE prosecution/conflict risks.</p>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-lead">Q1</div>
+                  <div>
+                    <h4>Establish Gov't Team</h4>
+                    <p>Formalize iRemedy's government sales, outreach, and requirements group in Q1 with David Gersten as proposed lead.</p>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-lead">Q1</div>
+                  <div>
+                    <h4>Onboard CFO</h4>
+                    <p>Stuart-based CFO with Wall Street Rolodex and public-company credibility. In-person Stuart interviews targeted for end of January.</p>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-lead">2027</div>
+                  <div>
+                    <h4>MetaPharma — CC / Roadie</h4>
+                    <p>Enable MetaPharma credit-card processing (key for Strive) and UPS/Roadie delivery via Kranti's introduction.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel">
+              <h3>Q1 Key Next Steps</h3>
+              <div class="stack">
+                <div class="item">
+                  <div class="item-lead">1</div>
+                  <div>
+                    <h4>Onboard CFO</h4>
+                    <p>Madison screens, Gary pitches, Amanda handles diligence, Leslie vets public-company fit. Stuart in-person interviews targeted end of January.</p>
+                    <span class="item-meta">Q1 / End of Jan</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-lead">2</div>
+                  <div>
+                    <h4>Onboard 3 Sales Reps / Quarter (First Group Jan–Feb)</h4>
+                    <p>Candidates: Eric, Jeremiah, Kevin. Target Jan 15–Feb 1 start so calling begins in January; Eric trains on supply with Lauren &amp; Anthony before 503A outreach.</p>
+                    <span class="item-meta">Jan–Feb</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-lead">3</div>
+                  <div>
+                    <h4>Hire David Gersten</h4>
+                    <p>Proposed head of the government group. Value agreed; timing open (6–12 mo ROI vs. ~90-day rep payback, offset by GSA readiness).</p>
+                    <span class="item-meta">Timing open</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-lead">4</div>
+                  <div>
+                    <h4>MetaPharma CC</h4>
+                    <p>Merchant / credit-card processing buildout. Natasha requested a call; LifeFile is protecting its fee stream. Paired with Roadie delivery.</p>
+                    <span class="item-meta">Near-term</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-lead">5</div>
+                  <div>
+                    <h4>GSA Demo</h4>
+                    <p>Ryan Dolan (GSA) reaching out after January to schedule a platform walkthrough. February targeted for the demo.</p>
+                    <span class="item-meta">February</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <aside class="callout">
+            <strong>Locked Operating Guardrails</strong>
+            <p>February 15 IPO remains the penciled target with little slack. Emergency VA quote through Badal is locked at a 10% margin. Sales rep hiring targets January starts (Eric, Jeremiah, Kevin) while Colin's transition is scheduled for the first week of January.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="vip-network">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">03 <span>Relationships</span></p>
+              <h2>VIP Network Directory</h2>
+            </div>
+          </div>
+          <p class="section-copy">
+            Starred contacts are strategic revenue leaders.
+          </p>
+
+          <div class="toolbar">
+            <div class="filter-row" role="group" aria-label="VIP category">
+              <button type="button" data-vip-filter="All" aria-pressed="true">All <span class="count">27</span></button>
+              <button type="button" data-vip-filter="Strategic Leaders" aria-pressed="false">Strategic Leaders <span class="count">3</span></button>
+              <button type="button" data-vip-filter="503A" aria-pressed="false">503A <span class="count">4</span></button>
+              <button type="button" data-vip-filter="Gov't" aria-pressed="false">Gov't <span class="count">11</span></button>
+              <button type="button" data-vip-filter="Commercial" aria-pressed="false">Commercial <span class="count">9</span></button>
+            </div>
+            <label class="search">
+              <span class="visually-hidden">Search VIP directory</span>
+              <input id="vip-search" type="search" placeholder="Search name, org, role, or next step..." />
+            </label>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Contact</th>
+                  <th>Track</th>
+                  <th>Org / Connection</th>
+                  <th>Why They Matter</th>
+                  <th>Next Step</th>
+                </tr>
+              </thead>
+              <tbody id="vip-body"></tbody>
+            </table>
+          </div>
+          <div class="vip-cards" id="vip-cards"></div>
+          <p class="empty" id="vip-empty" hidden>No contacts match the current filter and search term.</p>
+
+          <div class="note">
+            503A coverage was flagged as thin (~5 contacts and 1 account). Action: map the 20 most influential compounding-pharmacy leaders with Jeffry Bray, and build a dedicated Strive relationship map.
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-mist" id="whiteboard-reference">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">04 <span>Source boards</span></p>
+              <h2>Whiteboard Reference</h2>
+            </div>
+          </div>
+          <p class="section-copy">
+            The four conference-room boards from the December 22 planning session. Select a photo to view it larger.
+          </p>
+
+          <div class="boards">
+            <article class="board">
+              <h3>Key Accomplishments</h3>
+              <button class="board-photo" type="button" data-lightbox="photos/accomplishments.jpg" data-alt="Key Accomplishments whiteboard">
+                <img src="photos/accomplishments.jpg" alt="Key Accomplishments whiteboard listing 2027 milestones" width="1200" height="1600" />
+              </button>
+              <p class="board-hint">Click to enlarge</p>
+            </article>
+            <article class="board">
+              <h3>Annual Goal</h3>
+              <button class="board-photo" type="button" data-lightbox="photos/annual-goal.jpg" data-alt="Annual Goal whiteboard">
+                <img src="photos/annual-goal.jpg" alt="Annual Goal whiteboard showing the $150M target, revenue streams, and quarterly ramp" width="1200" height="1600" />
+              </button>
+              <p class="board-hint">Click to enlarge</p>
+            </article>
+            <article class="board">
+              <h3>VIP Network</h3>
+              <button class="board-photo" type="button" data-lightbox="photos/vip-network.jpg" data-alt="VIP Network whiteboard">
+                <img src="photos/vip-network.jpg" alt="VIP Network whiteboard listing government, 503A, and commercial contacts" width="1600" height="1200" />
+              </button>
+              <p class="board-hint">Click to enlarge</p>
+            </article>
+            <article class="board">
+              <h3>Key Next Steps</h3>
+              <button class="board-photo" type="button" data-lightbox="photos/next-steps.jpg" data-alt="Key Next Steps whiteboard">
+                <img src="photos/next-steps.jpg" alt="Key Next Steps whiteboard listing five Q1 actions" width="1200" height="1600" />
+              </button>
+              <p class="board-hint">Click to enlarge</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        Prepared for Anthony Paquin, Tony Paquin, and Willem Griffioen from the December 22, 2026 planning session.
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lightbox-close" type="button" id="lightbox-close">Close</button>
+      <img id="lightbox-image" alt="" />
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
